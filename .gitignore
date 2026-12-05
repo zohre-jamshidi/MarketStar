@@ -1,0 +1,28 @@
+# داده‌ها (حجیم)
+dev/
+standard/
+*.gz
+*.pdf
+
+# محیط مجازی
+.venv/
+__pycache__/
+*.pyc
+
+# Docker
+docker/retail_pg_data/
+
+# Secrets
+.env
+
+# پوشه‌هایی که نمی‌خواهیم در Git باشند
+screenshots/
+report/
+
+# IDE
+.vscode/
+.idea/
+
+# پوشه خالی data
+data/
+backup/
